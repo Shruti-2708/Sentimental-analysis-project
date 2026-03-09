@@ -1,2 +1,8 @@
-# Sentimental-analysis-project
-Developed an interactive sentiment analysis system using NLP and LSTM-based deep learning to analyze user input and predict emotions such as Positive, Negative, Neutral, and Irrelevant. Integrated an engaging frontend that displays avatars and expressions corresponding to detected sentiments for real-time visualization.
+# Sentiment Analysis Flask App
+
+This is a simple web app that performs sentiment analysis using a trained model.
+
+## 🚀 Setup
+
+1. Open a terminal (Command Prompt or VS Code terminal)
+2. Go to your project folder:
